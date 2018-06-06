@@ -1,0 +1,3 @@
+Para probar la aplicación será tan fácil como clonar el proyecto o descargar la carpeta. Necesitaremos también un ordenador MacOS que contenga al menos Xcode 9.3 (disponible desde el 29 de marzo de 2018).
+
+La carpeta contiene un proyecto de Xcode de tal forma que será tan sencillo como abrir el proyecto con este entorno de desarrollo y ejecutarlo en cualquier dispositivo, ya sea un simulador o conectado al ordenador (iPhone, iPad...).
