@@ -1,4 +1,3 @@
-## Cómo jugar
 **Quiz! permite realizar partidas con todas las preguntas de las que se compone tu base de datos**. Por defecto habrá dos preguntas para comenzar a jugar.
 
 <p align="center">
